@@ -1,0 +1,12 @@
+{
+  "name": "workshop-antigravity-despesas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Painel de Controle de Despesas da Equipe para o workshop de Google Antigravity.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
